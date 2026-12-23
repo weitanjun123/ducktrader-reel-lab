@@ -1,42 +1,62 @@
 [
  {
-  "channel": "Graham Stephan",
-  "title": "BREAKING: The Federal Reserve Just Broke The Stock Market",
-  "link": "https://youtu.be/hMJfxEyXGuQ",
-  "views": 760111,
-  "median": 55265,
-  "multiple": 13.8,
-  "age_days": 12.3,
-  "views_per_day": 61894
- },
- {
   "channel": "Sports Card Investor",
   "title": "Telling My Wife I Bought 35 Wemby Boxes at $8,000 Each \ud83d\ude2c",
   "link": "https://youtu.be/pHlknG3lmeQ",
-  "views": 328609,
-  "median": 28161,
-  "multiple": 11.7,
-  "age_days": 4.6,
-  "views_per_day": 72095
+  "views": 341707,
+  "median": 20066,
+  "multiple": 17.0,
+  "age_days": 5.5,
+  "views_per_day": 61825
  },
  {
   "channel": "Graham Stephan",
-  "title": "This Is What \u201cALWAYS\u201d Happens Before A Market Crash",
-  "link": "https://youtu.be/WAGYtN8vmqA",
-  "views": 349357,
-  "median": 55265,
-  "multiple": 6.3,
-  "age_days": 4.3,
-  "views_per_day": 81881
+  "title": "BREAKING: The Federal Reserve Just Broke The Stock Market",
+  "link": "https://youtu.be/hMJfxEyXGuQ",
+  "views": 760570,
+  "median": 56474,
+  "multiple": 13.5,
+  "age_days": 13.2,
+  "views_per_day": 57402
  },
  {
   "channel": "Anthony Mitchell",
   "title": "Pok\u00e9mon Is About to Hand You the Opportunity of a Lifetime (How to Use It)",
   "link": "https://youtu.be/oL2r7QIUP3E",
-  "views": 29883,
-  "median": 5303,
-  "multiple": 5.6,
-  "age_days": 12.6,
-  "views_per_day": 2363
+  "views": 30891,
+  "median": 4397,
+  "multiple": 7.0,
+  "age_days": 13.6,
+  "views_per_day": 2269
+ },
+ {
+  "channel": "Graham Stephan",
+  "title": "This Is What \u201cALWAYS\u201d Happens Before A Market Crash",
+  "link": "https://youtu.be/WAGYtN8vmqA",
+  "views": 353022,
+  "median": 56474,
+  "multiple": 6.3,
+  "age_days": 5.2,
+  "views_per_day": 67426
+ },
+ {
+  "channel": "Andrei Jikh",
+  "title": "America's Hidden Gold Fortune",
+  "link": "https://youtu.be/ZCoEylyY4FQ",
+  "views": 80484,
+  "median": 13906,
+  "multiple": 5.8,
+  "age_days": 6.2,
+  "views_per_day": 13082
+ },
+ {
+  "channel": "SMB Capital",
+  "title": "How to Forecast Targets With Surprising Accuracy",
+  "link": "https://youtu.be/jMVFbjt3w9s",
+  "views": 79424,
+  "median": 15131,
+  "multiple": 5.2,
+  "age_days": 12.2,
+  "views_per_day": 6530
  }
 ]
