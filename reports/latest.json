@@ -3,10 +3,20 @@
   "channel": "Andrei Jikh",
   "title": "This Is Financial Advice",
   "link": "https://youtu.be/7-thgLAYWd0",
-  "views": 2311560,
-  "median": 13993,
-  "multiple": 165.2,
-  "age_days": 3.3,
-  "views_per_day": 710148
+  "views": 2503371,
+  "median": 14264,
+  "multiple": 175.5,
+  "age_days": 4.3,
+  "views_per_day": 585318
+ },
+ {
+  "channel": "Andrei Jikh",
+  "title": "Bitcoin's Price Has a Gatekeeper",
+  "link": "https://youtu.be/_rbYssaOZX0",
+  "views": 82897,
+  "median": 14264,
+  "multiple": 5.8,
+  "age_days": 2.3,
+  "views_per_day": 36010
  }
 ]
