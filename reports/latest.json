@@ -1,12 +1,22 @@
 [
  {
-  "channel": "SMB Capital",
-  "title": "If You're a Serious Trader But Still Very Inconsistent, Please Watch This",
-  "link": "https://youtu.be/yAayybhQD1s",
-  "views": 116956,
-  "median": 22845,
-  "multiple": 5.1,
-  "age_days": 5.5,
-  "views_per_day": 21454
+  "channel": "Andrei Jikh",
+  "title": "Bitcoin's Price Has a Gatekeeper",
+  "link": "https://youtu.be/_rbYssaOZX0",
+  "views": 103637,
+  "median": 14193,
+  "multiple": 7.3,
+  "age_days": 5.3,
+  "views_per_day": 19453
+ },
+ {
+  "channel": "Andrei Jikh",
+  "title": "The Real Reason America Attacked Cuba",
+  "link": "https://youtu.be/EqaWfAXhJDc",
+  "views": 100487,
+  "median": 14193,
+  "multiple": 7.1,
+  "age_days": 0.1,
+  "views_per_day": 200974
  }
 ]
